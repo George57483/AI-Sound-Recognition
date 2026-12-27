@@ -221,3 +221,6 @@ __marimo__/
 *.ckpt
 events.out.tfevents.*
 lightning_logs/
+# Trained model weights and checkpoints
+*.pth
+*.ckpt
