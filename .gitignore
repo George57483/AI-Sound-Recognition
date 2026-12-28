@@ -224,3 +224,21 @@ lightning_logs/
 # Trained model weights and checkpoints
 *.pth
 *.ckpt
+
+# Audio datasets
+*.wav
+*.tar.gz
+
+# Model weights and cached embeddings
+*.pth
+*.pt
+*.ckpt
+
+# Training outputs
+Audio_AST/
+lightning_logs/
+runs/
+
+# Python cache
+__pycache__/
+.ipynb_checkpoints/
